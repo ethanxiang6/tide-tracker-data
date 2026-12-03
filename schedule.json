@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-03T06:59:02Z",
+  "lastUpdated": "2026-12-03T06:59:34Z",
   "notice": "Dates, names and artwork from the Wuthering Waves Wiki (wutheringwaves.fandom.com), CC BY-SA 3.0. Community-maintained and unofficial; times are Asia server time (UTC+8). Version notes list each patch's banner line-up. Outfit prices are not published by the wiki. Dev notes and maintenance have no structured source and are left empty.",
   "versions": [
     {
@@ -3319,7 +3319,7 @@
       "isRerun": true,
       "status": "CONFIRMED",
       "dateNote": "Times are Asia server time (UTC+8)",
-      "imageUrl": null,
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/a/ad/Absolute_Pulsation_Azure_Oath_2026-12-03.jpg/revision/latest/scale-to-width-down/640?cb=20261203025140",
       "note": null
     },
     {
@@ -3337,7 +3337,7 @@
       "isRerun": true,
       "status": "CONFIRMED",
       "dateNote": "Times are Asia server time (UTC+8)",
-      "imageUrl": null,
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/d/d9/Absolute_Pulsation_Firstlight%27s_Herald_2026-12-03.jpg/revision/latest/scale-to-width-down/640?cb=20261203025139",
       "note": null
     },
     {
@@ -3355,7 +3355,7 @@
       "isRerun": true,
       "status": "CONFIRMED",
       "dateNote": "Times are Asia server time (UTC+8)",
-      "imageUrl": null,
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/5/5f/Absolute_Pulsation_Frostburn_2026-12-03.jpg/revision/latest/scale-to-width-down/640?cb=20261203025142",
       "note": null
     },
     {
@@ -3373,7 +3373,7 @@
       "isRerun": true,
       "status": "CONFIRMED",
       "dateNote": "Times are Asia server time (UTC+8)",
-      "imageUrl": null,
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/1/10/Blessings_From_Dewy_Winds_2026-12-03.jpg/revision/latest/scale-to-width-down/640?cb=20261203025141",
       "note": null
     },
     {
@@ -3391,7 +3391,7 @@
       "isRerun": true,
       "status": "CONFIRMED",
       "dateNote": "Times are Asia server time (UTC+8)",
-      "imageUrl": null,
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/9/92/Thousand_Futures_Mirrored_in_Snow_2026-12-03.jpg/revision/latest/scale-to-width-down/640?cb=20261203025138",
       "note": null
     },
     {
@@ -3409,7 +3409,7 @@
       "isRerun": true,
       "status": "CONFIRMED",
       "dateNote": "Times are Asia server time (UTC+8)",
-      "imageUrl": null,
+      "imageUrl": "https://static.wikia.nocookie.net/wutheringwaves/images/c/c3/Voices_on_Azure_Feathers_2026-12-03.jpg/revision/latest/scale-to-width-down/640?cb=20261203025137",
       "note": null
     },
     {
@@ -10387,37 +10387,57 @@
     {
       "name": "April",
       "type": "CHARACTER",
+      "element": null,
+      "weaponType": null,
+      "rarity": null,
+      "version": null,
       "status": "CONFIRMED",
       "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
-      "source": "curated"
+      "source": "wiki"
     },
     {
       "name": "Cairn",
       "type": "CHARACTER",
+      "element": null,
+      "weaponType": null,
+      "rarity": null,
+      "version": null,
       "status": "CONFIRMED",
       "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
-      "source": "curated"
+      "source": "wiki"
     },
     {
       "name": "Gordia",
       "type": "CHARACTER",
+      "element": null,
+      "weaponType": null,
+      "rarity": null,
+      "version": null,
       "status": "CONFIRMED",
       "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
-      "source": "curated"
+      "source": "wiki"
     },
     {
       "name": "I.YA",
       "type": "CHARACTER",
+      "element": null,
+      "weaponType": null,
+      "rarity": null,
+      "version": null,
       "status": "CONFIRMED",
       "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
-      "source": "curated"
+      "source": "wiki"
     },
     {
       "name": "Simulsys",
       "type": "CHARACTER",
+      "element": null,
+      "weaponType": null,
+      "rarity": null,
+      "version": null,
       "status": "CONFIRMED",
       "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
-      "source": "curated"
+      "source": "wiki"
     }
   ]
 }
