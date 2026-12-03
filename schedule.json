@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-26T12:43:02Z",
+  "lastUpdated": "2026-12-03T06:59:02Z",
   "notice": "Dates, names and artwork from the Wuthering Waves Wiki (wutheringwaves.fandom.com), CC BY-SA 3.0. Community-maintained and unofficial; times are Asia server time (UTC+8). Version notes list each patch's banner line-up. Outfit prices are not published by the wiki. Dev notes and maintenance have no structured source and are left empty.",
   "versions": [
     {
@@ -220,6 +220,27 @@
       "phases": [],
       "status": "CONFIRMED",
       "dateNote": null
+    },
+    {
+      "number": "4.0",
+      "name": "Embers of the Everbright",
+      "startDate": "2026-12-22",
+      "endDate": null,
+      "phases": [
+        {
+          "number": 1,
+          "startDate": "2026-12-22",
+          "endDate": "2027-01-12"
+        },
+        {
+          "number": 2,
+          "startDate": "2027-01-12",
+          "endDate": null
+        }
+      ],
+      "status": "CONFIRMED",
+      "dateNote": "Release date from Kuro's official post (Nov 18, 2026), Asia server date (UTC+8). The launch hour isn't announced yet; phase dates are estimates.",
+      "source": "curated"
     }
   ],
   "banners": [
@@ -3390,6 +3411,114 @@
       "dateNote": "Times are Asia server time (UTC+8)",
       "imageUrl": null,
       "note": null
+    },
+    {
+      "id": "upcoming-character-aemeath-4.0",
+      "type": "CHARACTER",
+      "name": "",
+      "featured": "Aemeath",
+      "element": "FUSION",
+      "weaponType": "SWORD",
+      "rarity": 5,
+      "start": "2026-12-22",
+      "end": "2027-01-12",
+      "version": "4.0",
+      "phase": 1,
+      "isRerun": true,
+      "status": "LEAKED",
+      "dateNote": "Rerun from a Nov 28, 2026 leak. Not confirmed; Kuro usually confirms reruns at the pre-launch livestream.",
+      "imageUrl": null,
+      "note": null
+    },
+    {
+      "id": "upcoming-character-anna-4.0",
+      "type": "CHARACTER",
+      "name": "",
+      "featured": "Anna",
+      "element": "FUSION",
+      "weaponType": "RECTIFIER",
+      "rarity": 5,
+      "start": "2026-12-22",
+      "end": "2027-01-12",
+      "version": "4.0",
+      "phase": 1,
+      "isRerun": false,
+      "status": "PREDICTED",
+      "dateNote": "Officially revealed for 4.0 on Nov 21, 2026 (5★ Fusion Rectifier). Which phase she leads isn't announced; this is the community expectation.",
+      "imageUrl": null,
+      "note": null
+    },
+    {
+      "id": "upcoming-character-mornye-4.0",
+      "type": "CHARACTER",
+      "name": "",
+      "featured": "Mornye",
+      "element": "FUSION",
+      "weaponType": "BROADBLADE",
+      "rarity": 5,
+      "start": "2026-12-22",
+      "end": "2027-01-12",
+      "version": "4.0",
+      "phase": 1,
+      "isRerun": true,
+      "status": "LEAKED",
+      "dateNote": "Rerun from a Nov 28, 2026 leak. Not confirmed; Kuro usually confirms reruns at the pre-launch livestream.",
+      "imageUrl": null,
+      "note": null
+    },
+    {
+      "id": "upcoming-character-denia-4.0",
+      "type": "CHARACTER",
+      "name": "",
+      "featured": "Denia",
+      "element": "FUSION",
+      "weaponType": "RECTIFIER",
+      "rarity": 5,
+      "start": "2027-01-12",
+      "end": null,
+      "version": "4.0",
+      "phase": 2,
+      "isRerun": true,
+      "status": "LEAKED",
+      "dateNote": "Rerun from a Nov 28, 2026 leak. Not confirmed; Kuro usually confirms reruns at the pre-launch livestream.",
+      "imageUrl": null,
+      "note": null
+    },
+    {
+      "id": "upcoming-character-lucielle-4.0",
+      "type": "CHARACTER",
+      "name": "",
+      "featured": "Lucielle",
+      "element": "SPECTRO",
+      "weaponType": "PISTOLS",
+      "rarity": 5,
+      "start": "2027-01-12",
+      "end": null,
+      "version": "4.0",
+      "phase": 2,
+      "isRerun": false,
+      "status": "PREDICTED",
+      "dateNote": "Officially revealed for 4.0 on Nov 21, 2026 (5★ Spectro Pistols). Which phase she leads isn't announced; this is the community expectation.",
+      "imageUrl": null,
+      "note": null
+    },
+    {
+      "id": "upcoming-character-qingxiao-4.0",
+      "type": "CHARACTER",
+      "name": "",
+      "featured": "Qingxiao",
+      "element": "AERO",
+      "weaponType": "SWORD",
+      "rarity": 5,
+      "start": "2027-01-12",
+      "end": null,
+      "version": "4.0",
+      "phase": 2,
+      "isRerun": true,
+      "status": "LEAKED",
+      "dateNote": "Rerun from a Nov 28, 2026 leak. Not confirmed; Kuro usually confirms reruns at the pre-launch livestream.",
+      "imageUrl": null,
+      "note": null
     }
   ],
   "releaseHistory": [
@@ -3398,7 +3527,8 @@
       "kind": "CHARACTER",
       "dates": [
         "2026-02-05",
-        "2026-07-30"
+        "2026-07-30",
+        "2026-12-22"
       ]
     },
     {
@@ -3407,6 +3537,13 @@
       "dates": [
         "2024-06-28",
         "2025-01-23"
+      ]
+    },
+    {
+      "item": "Anna",
+      "kind": "CHARACTER",
+      "dates": [
+        "2026-12-22"
       ]
     },
     {
@@ -3540,7 +3677,8 @@
       "kind": "CHARACTER",
       "dates": [
         "2026-05-21",
-        "2026-08-20"
+        "2026-08-20",
+        "2027-01-12"
       ]
     },
     {
@@ -3684,6 +3822,13 @@
       ]
     },
     {
+      "item": "Lucielle",
+      "kind": "CHARACTER",
+      "dates": [
+        "2027-01-12"
+      ]
+    },
+    {
       "item": "Lucilla",
       "kind": "CHARACTER",
       "dates": [
@@ -3758,7 +3903,8 @@
       "dates": [
         "2026-01-15",
         "2026-04-30",
-        "2026-09-10"
+        "2026-09-10",
+        "2026-12-22"
       ]
     },
     {
@@ -3783,7 +3929,8 @@
       "item": "Qingxiao",
       "kind": "CHARACTER",
       "dates": [
-        "2026-08-20"
+        "2026-08-20",
+        "2027-01-12"
       ]
     },
     {
@@ -8260,6 +8407,74 @@
   ],
   "patchNotes": [
     {
+      "id": "version-4.0",
+      "versionNumber": "4.0",
+      "title": "Version 4.0 - Embers of the Everbright",
+      "releaseDate": "2026-12-22",
+      "type": "VERSION",
+      "summary": "6 banners across 2 phases. New resonators: Anna, Lucielle.",
+      "sourceUrl": null,
+      "status": "CONFIRMED",
+      "lastUpdated": "2026-12-22",
+      "isSample": false,
+      "entries": [
+        {
+          "category": "NEW_CONTENT",
+          "text": "Aemeath rerun, phase 1 (2026-12-22)",
+          "affectedItems": [
+            "Aemeath"
+          ],
+          "platform": "ALL",
+          "impact": "NONE"
+        },
+        {
+          "category": "NEW_CONTENT",
+          "text": "Anna debut, phase 1 (2026-12-22)",
+          "affectedItems": [
+            "Anna"
+          ],
+          "platform": "ALL",
+          "impact": "NONE"
+        },
+        {
+          "category": "NEW_CONTENT",
+          "text": "Mornye rerun, phase 1 (2026-12-22)",
+          "affectedItems": [
+            "Mornye"
+          ],
+          "platform": "ALL",
+          "impact": "NONE"
+        },
+        {
+          "category": "NEW_CONTENT",
+          "text": "Denia rerun, phase 2 (2027-01-12)",
+          "affectedItems": [
+            "Denia"
+          ],
+          "platform": "ALL",
+          "impact": "NONE"
+        },
+        {
+          "category": "NEW_CONTENT",
+          "text": "Lucielle debut, phase 2 (2027-01-12)",
+          "affectedItems": [
+            "Lucielle"
+          ],
+          "platform": "ALL",
+          "impact": "NONE"
+        },
+        {
+          "category": "NEW_CONTENT",
+          "text": "Qingxiao rerun, phase 2 (2027-01-12)",
+          "affectedItems": [
+            "Qingxiao"
+          ],
+          "platform": "ALL",
+          "impact": "NONE"
+        }
+      ]
+    },
+    {
       "id": "version-3.8",
       "versionNumber": "3.8",
       "title": "Version 3.8 - Lilies in a Dying Dream",
@@ -10167,5 +10382,42 @@
     }
   ],
   "devNotes": [],
-  "maintenance": []
+  "maintenance": [],
+  "announced": [
+    {
+      "name": "April",
+      "type": "CHARACTER",
+      "status": "CONFIRMED",
+      "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
+      "source": "curated"
+    },
+    {
+      "name": "Cairn",
+      "type": "CHARACTER",
+      "status": "CONFIRMED",
+      "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
+      "source": "curated"
+    },
+    {
+      "name": "Gordia",
+      "type": "CHARACTER",
+      "status": "CONFIRMED",
+      "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
+      "source": "curated"
+    },
+    {
+      "name": "I.YA",
+      "type": "CHARACTER",
+      "status": "CONFIRMED",
+      "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
+      "source": "curated"
+    },
+    {
+      "name": "Simulsys",
+      "type": "CHARACTER",
+      "status": "CONFIRMED",
+      "note": "Shown by Kuro as a New Federation resonator for a later 4.x version. Element and weapon not announced yet.",
+      "source": "curated"
+    }
+  ]
 }

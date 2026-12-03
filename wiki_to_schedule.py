@@ -367,13 +367,80 @@ def merge_upcoming(versions, banners, upcoming):
         have.add((btype, featured.lower(), ver))
 
     for uv in upcoming.get("versions", []):
-        for v in versions:
-            if v["number"] == uv.get("number") and not v.get("phases"):
+        num = uv.get("number")
+        match = [v for v in versions if v["number"] == num]
+        if not match and num:
+            # Announced before the wiki has a page for it: add it so its banners have a home.
+            versions.append({
+                "number": num,
+                "name": uv.get("name") or "",
+                "startDate": uv.get("startDate"),
+                "endDate": uv.get("endDate"),
+                "phases": uv.get("phases") or [],
+                "status": uv.get("status") or "PREDICTED",
+                "dateNote": uv.get("dateNote"),
+                "source": "curated",
+            })
+        for v in match:
+            if not v.get("phases"):
                 v["phases"] = uv.get("phases") or []
+    versions.sort(key=lambda v: [int(x) for x in v["number"].split(".")])
 
     merged = banners + added
     merged.sort(key=lambda b: (b["start"] or "9999", b["name"], b["featured"]))
     return ensure_unique_ids(merged, "banner"), len(added)
+
+
+# Wiki categories that list revealed resonators who aren't playable yet. Missing ones are skipped.
+ANNOUNCED_CATEGORIES = ["Upcoming Resonators", "Unreleased Resonators"]
+
+
+def build_announced(banners, upcoming, wiki_items=None):
+    """Revealed or leaked resonators and weapons with no banner yet.
+
+    Comes from the wiki's upcoming-resonator categories plus upcoming.json's "announced" list
+    (curated fields win). Anything already on a banner is dropped: the banner says more.
+    """
+    on_banner = {b["featured"].lower() for b in banners}
+    out = {}
+    for item in (wiki_items or []):
+        out[item["name"].lower()] = dict(item)
+    for u in upcoming.get("announced", []):
+        name = (u.get("name") or "").strip()
+        if not name:
+            continue
+        merged = out.get(name.lower(), {})
+        merged.update({k: v for k, v in u.items() if v is not None})
+        merged["name"] = name
+        merged.setdefault("type", "CHARACTER")
+        merged.setdefault("status", "CONFIRMED")
+        merged["source"] = merged.get("source") or "curated"
+        out[name.lower()] = merged
+    rows = [v for k, v in out.items() if k not in on_banner]
+    rows.sort(key=lambda a: (a.get("version") or "9", a["name"].lower()))
+    return rows
+
+
+def wiki_announced():
+    titles = set()
+    for cat in ANNOUNCED_CATEGORIES:
+        try:
+            titles |= {t for t in category(cat) if ":" not in t and "/" not in t}
+        except Exception as e:
+            log("  category %s unavailable: %s" % (cat, e))
+    if not titles:
+        return []
+    attrs = attributes(titles)
+    out = []
+    for t in sorted(titles):
+        a = attrs.get(t, {})
+        out.append({
+            "name": t, "type": "CHARACTER",
+            "element": a.get("element"), "weaponType": a.get("weaponType"), "rarity": a.get("rarity"),
+            "version": None, "status": "CONFIRMED",
+            "note": "Listed as upcoming on the Wuthering Waves Wiki.", "source": "wiki",
+        })
+    return out
 
 
 def build_release_history(banners):
@@ -531,15 +598,18 @@ def merge_only(out):
     links = {n["versionNumber"]: n.get("sourceUrl") for n in old.get("patchNotes", [])
              if n.get("sourceUrl")}
     wiki_banners = [b for b in old["banners"] if not b["id"].startswith(UPCOMING_PREFIX)]
-    versions = old["versions"]
-    banners, n = merge_upcoming(versions, wiki_banners, load_upcoming())
+    versions = [v for v in old["versions"] if v.get("source") != "curated"]
+    upcoming = load_upcoming()
+    banners, n = merge_upcoming(versions, wiki_banners, upcoming)
+    wiki_items = [a for a in old.get("announced", []) if a.get("source") == "wiki"]
+    announced = build_announced(banners, upcoming, wiki_items)
     log("  %d upcoming banner(s) merged" % n)
     write_doc(out, versions, banners, build_release_history(banners),
               old.get("shop", []), old.get("events", []),
-              build_patch_notes(versions, banners, links))
+              build_patch_notes(versions, banners, links), announced)
 
 
-def write_doc(out, versions, banners, history, shop, events, notes):
+def write_doc(out, versions, banners, history, shop, events, notes, announced=()):
     doc = {
         "schemaVersion": 1,
         "lastUpdated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -556,6 +626,8 @@ def write_doc(out, versions, banners, history, shop, events, notes):
         "patchNotes": notes,
         "devNotes": [],
         "maintenance": [],
+        # Revealed or leaked, no banner yet. Older app builds ignore this key.
+        "announced": list(announced),
     }
     # `lastUpdated` moves on every run, so compare everything else and leave the file
     # alone when nothing real changed. A scheduled rebuild can then just check `git diff`.
@@ -612,8 +684,12 @@ def main():
 
     windows = version_windows(versions)
     banners = build_banners(char_pages, weap_pages, windows, attrs, images)
-    banners, n = merge_upcoming(versions, banners, load_upcoming())
+    upcoming = load_upcoming()
+    banners, n = merge_upcoming(versions, banners, upcoming)
     log("  %d announced banner(s) from upcoming.json not on the wiki yet" % n)
+    log("fetching upcoming resonators...")
+    announced = build_announced(banners, upcoming, wiki_announced())
+    log("  %d announced without a banner" % len(announced))
     history = build_release_history(banners)
     notes = build_patch_notes(versions, banners, links)
     log("  %d banners, %d tracked items, %d version notes" % (len(banners), len(history), len(notes)))
@@ -628,7 +704,7 @@ def main():
         events = build_events(wikitext(category("Events")), windows)
         log("  %d dated events" % len(events))
 
-    write_doc(args.out, versions, banners, history, shop, events, notes)
+    write_doc(args.out, versions, banners, history, shop, events, notes, announced)
 
 
 if __name__ == "__main__":
