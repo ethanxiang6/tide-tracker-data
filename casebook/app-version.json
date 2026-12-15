@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.0",
-  "url": "https://github.com/ethanxiang6/WuWa-Tracker/releases/tag/casebook-v1.0.0",
-  "notes": "First release.",
+  "versionName": "1.0.1",
+  "url": "https://github.com/ethanxiang6/Casebook/releases/tag/v1.0.1",
+  "notes": "Casebook moved to its own repo and signing key. Uninstall 1.0.0 once (save a backup in Settings first), then install this. Future updates install over it.",
   "published": "2026-12-14"
 }
