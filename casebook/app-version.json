@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.1",
-  "url": "https://github.com/ethanxiang6/Casebook/releases/tag/v1.0.1",
-  "notes": "Casebook moved to its own repo and signing key. Uninstall 1.0.0 once (save a backup in Settings first), then install this. Future updates install over it.",
+  "versionName": "1.0.2",
+  "url": "https://github.com/ethanxiang6/Casebook/releases/tag/v1.0.2",
+  "notes": "Munin is the app icon. Coming from 1.0.0: uninstall once first (save a backup in Settings), since Casebook now has its own signing key.",
   "published": "2026-12-14"
 }
