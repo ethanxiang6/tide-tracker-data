@@ -1,0 +1,319 @@
+{
+  "updated": "2026-12-14",
+  "_readme": "Casebook game data. Times are UTC+8 (how Elementa publishes them). A plain date means the time isn't announced. Kinds: LIMITED_CHARACTER, LIMITED_MOTIVE, STANDARD_CHARACTER, STANDARD_MOTIVE, DEBUT. Event types: LIMITED, LOGIN, BATTLE_PASS, ENDGAME, STORY, PERMANENT, WEB, SHOP. Status: CONFIRMED, LEAKED, PREDICTED. Bump 'updated' on every edit.",
+  "versions": [
+    {
+      "number": "1.0",
+      "name": "Burned to Cinders",
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2027-01-25T05:59:00+08:00"
+    },
+    {
+      "number": "1.1",
+      "name": "Of Bygone Dreams and First Snow",
+      "start": "2027-01-25",
+      "note": "Start time not announced yet."
+    }
+  ],
+  "banners": [
+    {
+      "id": "cinderella-1-0",
+      "name": "The Ant's Revenge",
+      "kind": "LIMITED_CHARACTER",
+      "featured": "Cinderella",
+      "damageType": "Ignis",
+      "role": "Outlaw",
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2027-01-04T11:59:00+08:00",
+      "version": "1.0",
+      "phase": 1
+    },
+    {
+      "id": "burning-stone-1-0",
+      "name": "Her Heart, the Flames Within",
+      "kind": "LIMITED_MOTIVE",
+      "featured": "The Burning Stone Mystery",
+      "rateUp4": [
+        "The Office Mystery",
+        "The Duplicity Mystery",
+        "The Heart Rate Mystery"
+      ],
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2027-01-04T11:59:00+08:00",
+      "version": "1.0",
+      "phase": 1,
+      "note": "Cinderella's signature Motive."
+    },
+    {
+      "id": "red-rose-1-0",
+      "name": "Rood of Blood",
+      "kind": "LIMITED_CHARACTER",
+      "featured": "Red Rose",
+      "damageType": "Ignis",
+      "role": "Saviour",
+      "start": "2027-01-04T12:00:00+08:00",
+      "end": "2027-01-25T05:59:00+08:00",
+      "version": "1.0",
+      "phase": 2,
+      "note": "Shares the 100-pull counter with Cinderella's banner. Banner title from fan sites."
+    },
+    {
+      "id": "bloodbath-1-0",
+      "name": "Limited-Time Monologue",
+      "kind": "LIMITED_MOTIVE",
+      "featured": "The Bloodbath Mystery",
+      "start": "2027-01-04T12:00:00+08:00",
+      "end": "2027-01-25T05:59:00+08:00",
+      "version": "1.0",
+      "phase": 2,
+      "note": "Red Rose's signature Motive."
+    },
+    {
+      "id": "bunsen-1-1",
+      "name": "Version 1.1 Repertoire",
+      "kind": "LIMITED_CHARACTER",
+      "featured": "Bunsen",
+      "start": "2027-01-25",
+      "version": "1.1",
+      "phase": 1,
+      "note": "Start time and end date not announced. The 100-pull counter carries over."
+    },
+    {
+      "id": "neither-longing-1-1",
+      "name": "Version 1.1 Monologue",
+      "kind": "LIMITED_MOTIVE",
+      "featured": "Neither Longing nor Belonging",
+      "start": "2027-01-25",
+      "version": "1.1",
+      "phase": 1,
+      "note": "Bunsen's Motive. Stats not announced."
+    },
+    {
+      "id": "beyond-the-curtain",
+      "name": "Beyond the Curtain",
+      "kind": "STANDARD_CHARACTER",
+      "start": "2026-12-14T11:00:00+08:00",
+      "note": "Permanent. At 200 Revelations, Opening Act Curation lets you pick one standard 5★ for free."
+    },
+    {
+      "id": "hidden-pages",
+      "name": "Hidden Pages",
+      "kind": "STANDARD_MOTIVE",
+      "start": "2026-12-14T11:00:00+08:00",
+      "note": "Permanent. 5★ Motives: Daydream, Ordinance, Chivalry, Unrecognised Gear, Love and Death Mysteries."
+    },
+    {
+      "id": "a-new-curtain-rises",
+      "name": "A New Curtain Rises",
+      "kind": "DEBUT",
+      "start": "2026-12-14T11:00:00+08:00",
+      "note": "Beginner banner: a standard 5★ (Rex, Gratia, Tinsley, Morgane or Cynthia II) within 50. Reveal 10 only, Simulation Shots 20% off, closes at 50 Revelations."
+    }
+  ],
+  "events": [
+    {
+      "id": "opening-sign-in",
+      "name": "Opening Sign In",
+      "type": "LOGIN",
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2027-01-25T05:59:00+08:00",
+      "rewards": "Judgement Shot ×10 over seven days of logging in.",
+      "version": "1.0"
+    },
+    {
+      "id": "fortnight-of-deduction",
+      "name": "Fortnight of Deduction",
+      "type": "LOGIN",
+      "start": "2026-12-14T11:00:00+08:00",
+      "rewards": "14-day check-in: 5★ Cynthia II, her signature Motive The Daydream Mystery, a mount cosmetic and pulls.",
+      "note": "Permanent for new accounts."
+    },
+    {
+      "id": "starlight-gleaning",
+      "name": "Starlight Gleaning",
+      "type": "LIMITED",
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2027-01-25T05:59:00+08:00",
+      "rewards": "Nightstride mount, Ashley outfit, Judgement Shot ×10, Simulation Shot ×5, Deduction Shot ×5, profile cosmetics.",
+      "note": "First draw is free; extra keys cost 90 Philosopher's Stones.",
+      "version": "1.0"
+    },
+    {
+      "id": "mystery-unveiled",
+      "name": "Mystery Unveiled rewards",
+      "type": "WEB",
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2026-12-29T10:00:00+08:00",
+      "rewards": "4★ Motive The Curiosity Mystery and launch items, if you took part in the pre-launch web event.",
+      "version": "1.0"
+    },
+    {
+      "id": "truthfinders-warrant-s1",
+      "name": "Truthfinder's Warrant, Season 1",
+      "type": "BATTLE_PASS",
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2027-02-17T03:59:00+08:00",
+      "rewards": "Free track: Simulation Shot ×5 and materials. Paid track: 680 Reactor Crystals, Judgement Shot ×5, Simulation Shot ×2, a Motive selector.",
+      "note": "Paid upgrades close Feb 17, 02:59."
+    },
+    {
+      "id": "brainstorm-1-0-p1",
+      "name": "Brainstorm, phase 1",
+      "type": "ENDGAME",
+      "start": "2026-12-14T11:00:00+08:00",
+      "end": "2027-01-11T03:59:00+08:00",
+      "rewards": "Endgame rotation. Rewards per the in-game page.",
+      "version": "1.0"
+    },
+    {
+      "id": "brainstorm-1-0-p2",
+      "name": "Brainstorm, phase 2",
+      "type": "ENDGAME",
+      "start": "2027-01-11T04:00:00+08:00",
+      "end": "2027-01-25T05:59:00+08:00",
+      "version": "1.0"
+    },
+    {
+      "id": "handbook-short-jaunts",
+      "name": "Handbook to Short Jaunts",
+      "type": "LIMITED",
+      "start": "2026-12-31",
+      "rewards": "Not announced yet.",
+      "version": "1.0"
+    },
+    {
+      "id": "daily-procurement-1-0",
+      "name": "Daily Procurement",
+      "type": "LIMITED",
+      "start": "2027-01-17",
+      "rewards": "Not announced yet.",
+      "version": "1.0"
+    },
+    {
+      "id": "night-in-full-bloom",
+      "name": "A Night in Full Bloom",
+      "type": "LIMITED",
+      "start": "2027-01-25",
+      "version": "1.1"
+    },
+    {
+      "id": "anipop-1-1",
+      "name": "Anipop's Adventures Between the Pages",
+      "type": "LIMITED",
+      "start": "2027-01-30",
+      "version": "1.1"
+    },
+    {
+      "id": "daily-procurement-1-1",
+      "name": "Daily Procurement",
+      "type": "LIMITED",
+      "start": "2027-02-10",
+      "version": "1.1"
+    },
+    {
+      "id": "brainstorm-1-1-a",
+      "name": "Brainstorm: Cognitive Cleansing",
+      "type": "ENDGAME",
+      "start": "2027-01-25",
+      "version": "1.1"
+    },
+    {
+      "id": "brainstorm-1-1-b",
+      "name": "Brainstorm: Tidal Effect",
+      "type": "ENDGAME",
+      "start": "2027-02-08",
+      "version": "1.1"
+    },
+    {
+      "id": "hilberts-hotel",
+      "name": "Hilbert's Hotel",
+      "type": "PERMANENT",
+      "start": "2026-12-14T11:00:00+08:00"
+    },
+    {
+      "id": "tale-of-growth",
+      "name": "A Tale of Growth",
+      "type": "PERMANENT",
+      "start": "2026-12-14T11:00:00+08:00"
+    },
+    {
+      "id": "city-wanderers-guide",
+      "name": "City Wanderer's Guide",
+      "type": "PERMANENT",
+      "start": "2026-12-14T11:00:00+08:00"
+    },
+    {
+      "id": "mobius-strip",
+      "name": "Möbius Strip",
+      "type": "PERMANENT",
+      "start": "2027-01-25",
+      "version": "1.1"
+    },
+    {
+      "id": "story-burned-to-cinders",
+      "name": "Burned to Cinders",
+      "type": "STORY",
+      "start": "2026-12-14T11:00:00+08:00",
+      "note": "Main story, Chapter 1."
+    },
+    {
+      "id": "story-resurrection",
+      "name": "The Resurrection Mystery",
+      "type": "STORY",
+      "start": "2026-12-14T11:00:00+08:00"
+    },
+    {
+      "id": "story-where-love-withers",
+      "name": "Where Love Withers",
+      "type": "STORY",
+      "start": "2027-01-04T12:00:00+08:00",
+      "version": "1.0"
+    },
+    {
+      "id": "story-seance",
+      "name": "The Séance Mystery",
+      "type": "STORY",
+      "start": "2027-01-25",
+      "version": "1.1"
+    }
+  ],
+  "codes": [
+    {
+      "code": "SILVERPALACE1214",
+      "rewards": "1,600 Reactor Crystals, 30,000 Ounces, 40 The Science of All Things Vol. I, 40 Paper Bookmark of Conspiracy, 10 Instinct Cache Crates and more.",
+      "added": "2026-12-14",
+      "expires": "2026-12-21T23:59:00+08:00",
+      "note": "Launch code."
+    },
+    {
+      "code": "SILVERPALACESPB",
+      "rewards": "Ounces and upgrade materials (amounts differ between sources).",
+      "added": "2026-12-14",
+      "note": "Reported working at launch; no expiry announced."
+    },
+    {
+      "code": "SILVERGIFT",
+      "rewards": "Ounces and upgrade materials (amounts differ between sources).",
+      "added": "2026-12-14",
+      "note": "Reported working at launch; no expiry announced."
+    },
+    {
+      "code": "SP777",
+      "rewards": "Ounces and upgrade materials (amounts differ between sources).",
+      "added": "2026-12-14",
+      "note": "Reported working at launch; no expiry announced."
+    },
+    {
+      "code": "SP888",
+      "rewards": "Ounces and upgrade materials (amounts differ between sources).",
+      "added": "2026-12-14",
+      "note": "Reported working at launch; no expiry announced."
+    },
+    {
+      "code": "SP1214",
+      "rewards": "Ounces and upgrade materials (amounts differ between sources).",
+      "added": "2026-12-14",
+      "note": "Reported working at launch; no expiry announced."
+    }
+  ]
+}
